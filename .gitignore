@@ -1,0 +1,10 @@
+venv/
+env/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+dqn_lunar_lander.pth
+results/
